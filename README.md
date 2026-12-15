@@ -50,6 +50,7 @@
 - [Pipeline Templates](https://gitlab.com/gitlab-org/gitlab/-/tree/master/lib/gitlab/ci/templates) – Predefined CI/CD templates for common stacks.
 - [Multi-Project Pipelines](https://docs.gitlab.com/ee/ci/multi_project_pipelines.html) – Coordinate pipelines across repositories.
 - [gitlab-ci-verify](https://github.com/timo-reymann/gitlab-ci-verify) – Open-source linter for GitLab CI files that combines the CI Lint API, ShellCheck, built-in checks, and custom Rego policies.
+- [ZeroLog Pipeline Converter](https://github.com/ZerologCH/pipeline-converter) — MIT Rust/WASM and CLI converter between `.gitlab-ci.yml` and GitHub, Forgejo, Gitea, Woodpecker, Drone, and Jenkins pipelines with secret redaction.
 
 ## Runners & Execution
 
