@@ -96,6 +96,7 @@
 
 - [Slack Integration](https://docs.gitlab.com/ee/user/project/integrations/slack.html) – Notifications and workflow updates in Slack.
 - [Jira Integration](https://docs.gitlab.com/ee/user/project/integrations/jira.html) – Sync issues and development workflows.
+- [Mergehand](https://mergehand.com) — Deliver GitLab Issues, Jira, YouTrack, or Trello tasks as GitLab merge requests and private draft review notes on GitLab.com or your own GitLab via Docker or GitLab CI.
 - [Sentry Integration](https://docs.gitlab.com/ee/user/project/integrations/sentry.html) – Error tracking integration.
 - [Datadog Integration](https://docs.gitlab.com/ee/user/project/integrations/datadog.html) – Monitoring and observability.
 - [PagerDuty Integration](https://docs.gitlab.com/ee/user/project/integrations/pagerduty.html) – Incident response and alerting.
