@@ -116,6 +116,7 @@
 - [Backup & Restore](https://docs.gitlab.com/ee/raketasks/backup_restore.html) – Data protection and recovery procedures.
 - [Scaling GitLab](https://docs.gitlab.com/ee/administration/reference_architectures/) – Reference architectures for large installations.
 - [Security Hardening](https://docs.gitlab.com/ee/security/) – Best practices for securing GitLab instances.
+- [GitLab Support Dates](https://versiondude.net/support/gitlab) – Table of GitLab release lines with latest patch and security-support end date, for planning self-managed upgrades.
 
 ## Learning Resources
 
