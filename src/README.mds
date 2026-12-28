@@ -1,41 +1,136 @@
-doc "Awesome Name" {
+doc "Awesome GitLab" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
-    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
-    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
-    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
-    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
+    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/brandonhimpfen/awesome-lists"),
+    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/brandonhimpfen/support"),
+    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/brandonhimpfen"),
+    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/brandonhimpfen"),
+    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/brandonhimpfen"),
+    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/ListsAwesome"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
-  |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
-  |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | > A curated list of tools, features, integrations, workflows, and learning resources for **GitLab**, covering source control, CI/CD, DevSecOps, project management, and cloud-native software delivery.
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "Official Resources" {
+    | - [GitLab](https://gitlab.com/) – Single application for the entire DevSecOps lifecycle.
+    | - [GitLab Documentation](https://docs.gitlab.com/) – Official documentation for GitLab features and configuration.
+    | - [GitLab Blog](https://about.gitlab.com/blog/) – Product updates, engineering posts, and DevOps insights.
+    | - [GitLab Status](https://status.gitlab.com/) – Real-time availability and incident reporting.
+    | - [GitLab Handbook](https://handbook.gitlab.com/) – Open company handbook detailing GitLab processes and culture.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
+  section "Core Platform Features" {
+    | - [Source Code Management](https://docs.gitlab.com/ee/user/project/repository/) – Git-based repositories with branching, merging, and permissions.
+    | - [Merge Requests](https://docs.gitlab.com/ee/user/project/merge_requests/) – Code review, approvals, and collaboration workflows.
+    | - [Issues](https://docs.gitlab.com/ee/user/project/issues/) – Built-in issue tracking and planning.
+    | - [Wiki](https://docs.gitlab.com/ee/user/project/wiki/) – Project documentation and knowledge bases.
+    | - [Snippets](https://docs.gitlab.com/ee/user/snippets/) – Share and manage reusable code snippets.
+  }
+
+  section "GitLab CI/CD" {
+    | - [GitLab CI/CD](https://docs.gitlab.com/ee/ci/) – Integrated continuous integration and delivery system.
+    | - [`.gitlab-ci.yml`](https://docs.gitlab.com/ee/ci/yaml/) – Declarative pipeline configuration file.
+    | - [Pipelines](https://docs.gitlab.com/ee/ci/pipelines/) – Automated workflows triggered by code changes.
+    | - [Pipeline Templates](https://gitlab.com/gitlab-org/gitlab/-/tree/master/lib/gitlab/ci/templates) – Predefined CI/CD templates for common stacks.
+    | - [Multi-Project Pipelines](https://docs.gitlab.com/ee/ci/multi_project_pipelines.html) – Coordinate pipelines across repositories.
+    | - [gitlab-ci-verify](https://github.com/timo-reymann/gitlab-ci-verify) – Open-source linter for GitLab CI files that combines the CI Lint API, ShellCheck, built-in checks, and custom Rego policies.
+  }
+
+  section "Runners & Execution" {
+    | - [GitLab Runner](https://docs.gitlab.com/runner/) – Agent that executes CI/CD jobs.
+    | - [Docker Executor](https://docs.gitlab.com/runner/executors/docker.html) – Run jobs inside Docker containers.
+    | - [Shell Executor](https://docs.gitlab.com/runner/executors/shell.html) – Execute jobs directly on host machines.
+    | - [Kubernetes Executor](https://docs.gitlab.com/runner/executors/kubernetes.html) – Run CI jobs as Kubernetes pods.
+    | - [Autoscaling Runners](https://docs.gitlab.com/runner/configuration/autoscale.html) – Automatically scale runners using cloud providers.
+  }
+
+  section "DevSecOps & Security" {
+    | - [SAST](https://docs.gitlab.com/ee/user/application_security/sast/) – Static application security testing in pipelines.
+    | - [DAST](https://docs.gitlab.com/ee/user/application_security/dast/) – Dynamic security testing for running apps.
+    | - [Dependency Scanning](https://docs.gitlab.com/ee/user/application_security/dependency_scanning/) – Identify vulnerable dependencies.
+    | - [Container Scanning](https://docs.gitlab.com/ee/user/application_security/container_scanning/) – Scan container images for vulnerabilities.
+    | - [License Compliance](https://docs.gitlab.com/ee/user/compliance/license_compliance/) – Track and enforce open-source licenses.
+    | - [Secret Detection](https://docs.gitlab.com/ee/user/application_security/secret_detection/) – Detect leaked secrets in repositories.
+  }
+
+  section "Infrastructure & Cloud" {
+    | - [Infrastructure as Code](https://docs.gitlab.com/ee/user/infrastructure/) – Manage infrastructure directly from GitLab.
+    | - [Terraform Integration](https://docs.gitlab.com/ee/user/infrastructure/iac/terraform.html) – Native Terraform workflows and state management.
+    | - [AWS Integration](https://docs.gitlab.com/ee/user/integration/aws.html) – Deploy and manage workloads on AWS.
+    | - [Google Cloud Integration](https://docs.gitlab.com/ee/user/integration/google_cloud.html) – CI/CD and deployment workflows for GCP.
+    | - [Azure Integration](https://docs.gitlab.com/ee/user/integration/azure.html) – Azure DevOps and cloud deployment support.
+  }
+
+  section "Containers & Kubernetes" {
+    | - [GitLab Container Registry](https://docs.gitlab.com/ee/user/packages/container_registry/) – Built-in Docker image registry.
+    | - [GitLab Kubernetes Integration](https://docs.gitlab.com/ee/user/project/clusters/) – Connect and deploy to Kubernetes clusters.
+    | - [Auto DevOps](https://docs.gitlab.com/ee/topics/autodevops/) – Automated CI/CD pipelines with best-practice defaults.
+    | - [Helm Charts](https://docs.gitlab.com/charts/) – Official Helm charts for deploying GitLab.
+    | - [GitOps with GitLab](https://docs.gitlab.com/ee/topics/gitops/) – Declarative infrastructure and application delivery.
+  }
+
+  section "Automation & APIs" {
+    | - [GitLab REST API](https://docs.gitlab.com/ee/api/) – Programmatic access to GitLab resources.
+    | - [GraphQL API](https://docs.gitlab.com/ee/api/graphql/) – Flexible querying of GitLab data.
+    | - [Webhooks](https://docs.gitlab.com/ee/user/project/integrations/webhooks.html) – Trigger external systems from GitLab events.
+    | - [GitLab CLI (glab)](https://gitlab.com/gitlab-org/cli) – Command-line interface for GitLab.
+    | - [Terraform GitLab Provider](https://registry.terraform.io/providers/gitlabhq/gitlab/latest) – Manage GitLab resources as code.
+  }
+
+  section "Integrations" {
+    | - [Slack Integration](https://docs.gitlab.com/ee/user/project/integrations/slack.html) – Notifications and workflow updates in Slack.
+    | - [Jira Integration](https://docs.gitlab.com/ee/user/project/integrations/jira.html) – Sync issues and development workflows.
+    | - [Mergehand](https://mergehand.com) — Deliver GitLab Issues, Jira, YouTrack, or Trello tasks as GitLab merge requests and private draft review notes on GitLab.com or your own GitLab via Docker or GitLab CI.
+    | - [Sentry Integration](https://docs.gitlab.com/ee/user/project/integrations/sentry.html) – Error tracking integration.
+    | - [Datadog Integration](https://docs.gitlab.com/ee/user/project/integrations/datadog.html) – Monitoring and observability.
+    | - [PagerDuty Integration](https://docs.gitlab.com/ee/user/project/integrations/pagerduty.html) – Incident response and alerting.
+  }
+
+  section "Project & Product Management" {
+    | - [Epics](https://docs.gitlab.com/ee/user/group/epics/) – Plan and track large initiatives.
+    | - [Roadmaps](https://docs.gitlab.com/ee/user/group/roadmaps/) – Visualize project timelines.
+    | - [Milestones](https://docs.gitlab.com/ee/user/project/milestones/) – Organize work into deliverable phases.
+    | - [Issue Boards](https://docs.gitlab.com/ee/user/project/issue_board.html) – Kanban-style workflow management.
+    | - [Value Stream Analytics](https://docs.gitlab.com/ee/user/analytics/value_stream_analytics.html) – Measure DevOps efficiency and throughput.
+  }
+
+  section "Self-Hosting & Administration" {
+    | - [GitLab Omnibus](https://docs.gitlab.com/omnibus/) – Single-package installation for self-managed GitLab.
+    | - [GitLab Runner Installation](https://docs.gitlab.com/runner/install/) – Setup and manage GitLab runners.
+    | - [Backup & Restore](https://docs.gitlab.com/ee/raketasks/backup_restore.html) – Data protection and recovery procedures.
+    | - [Scaling GitLab](https://docs.gitlab.com/ee/administration/reference_architectures/) – Reference architectures for large installations.
+    | - [Security Hardening](https://docs.gitlab.com/ee/security/) – Best practices for securing GitLab instances.
+  }
+
+  section "Learning Resources" {
+    section "Tutorials" {
+      | - [GitLab CI/CD Tutorials](https://docs.gitlab.com/ee/ci/examples/) – Practical pipeline examples.
+      | - [GitLab University](https://about.gitlab.com/learn/) – Free and paid training courses.
+      | - [Auto DevOps Guide](https://docs.gitlab.com/ee/topics/autodevops/) – End-to-end automated delivery workflows.
+    }
+
+    section "Guides" {
+      | - [DevSecOps with GitLab](https://about.gitlab.com/solutions/devsecops/) – Security-first software delivery practices.
+      | - [CI/CD Best Practices](https://docs.gitlab.com/ee/ci/pipelines/best_practices.html) – Recommended pipeline design patterns.
+      | - [GitOps Guide](https://docs.gitlab.com/ee/topics/gitops/) – Declarative infrastructure and application delivery.
+    }
+
+    section "Courses" {
+      | - *GitLab CI/CD Fundamentals* – Building and maintaining pipelines.
+      | - *DevSecOps with GitLab* – Secure software delivery workflows.
+      | - *Managing GitLab at Scale* – Administration and operations training.
     }
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - [Awesome DevOps](https://github.com/brandonhimpfen/awesome-devops)
+    | - [Awesome CI/CD](https://github.com/brandonhimpfen/awesome-cicd)
+    | - [Awesome Docker](https://github.com/brandonhimpfen/awesome-docker)
+    | - [Awesome Kubernetes](https://github.com/brandonhimpfen/awesome-kubernetes)
+    | - [Awesome Cloud](https://github.com/brandonhimpfen/awesome-cloud)
   }
 
   section "Contribute" {
@@ -45,17 +140,6 @@ doc "Awesome Name" {
   }
 
   section "License" {
-    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
+    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
   }
 }
