@@ -59,6 +59,7 @@
 - [Shell Executor](https://docs.gitlab.com/runner/executors/shell.html) – Execute jobs directly on host machines.
 - [Kubernetes Executor](https://docs.gitlab.com/runner/executors/kubernetes.html) – Run CI jobs as Kubernetes pods.
 - [Autoscaling Runners](https://docs.gitlab.com/runner/configuration/autoscale.html) – Automatically scale runners using cloud providers.
+- [SuperCI](https://github.com/supercorp-ai/superci) – Open-source CI router that directs GitLab CI jobs to self-hosted computers, AWS Spot instances, and Cloudflare Containers using runner tags and configurable provider routing.
 
 ## DevSecOps & Security
 
